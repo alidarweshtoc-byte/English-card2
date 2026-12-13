@@ -1,0 +1,13 @@
+{
+  "appId": "app.englishcard.mobile",
+  "appName": "English Card",
+  "webDir": "dist",
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    },
+    "CapacitorCookies": {
+      "enabled": true
+    }
+  }
+}
